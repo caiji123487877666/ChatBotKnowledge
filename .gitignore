@@ -20,3 +20,6 @@ __pycache__/
 # 密钥与本地配置
 .env
 .env.*
+
+# 暂时不入库，整理好再提交（恢复时删掉这行并 git add readme.md）
+readme.md

@@ -1,0 +1,22 @@
+# 虚拟环境（1.2GB，用 py -m venv .venv 重建）
+.venv/
+
+# 模型权重（390MB，用 _fetch_model.py 重新下载）
+.models/
+.hf/
+
+# 向量库：构建产物，改文档后需重建，不入库
+04-向量库/
+
+# 运行时状态
+.server_port
+.tmp/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 密钥与本地配置
+.env
+.env.*
